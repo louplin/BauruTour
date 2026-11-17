@@ -43,13 +43,13 @@ namespace BaurusTour.Telas.TelaBusca
             lblQuantidade = new Label();
             lblTituloSecao = new Label();
             pnlCabecalho = new Panel();
+            txtBusca = new TextBox();
             flpCategorias = new FlowLayoutPanel();
             btnCategoriaTodos = new Button();
             btnCategoriaNatureza = new Button();
             btnCategoriaGastronomia = new Button();
             btnCategoriaLazerCultura = new Button();
             btnCategoriaCompras = new Button();
-            txtBusca = new TextBox();
             lblSubtitulo = new Label();
             lblTitulo = new Label();
             picLogo = new PictureBox();
@@ -251,7 +251,7 @@ namespace BaurusTour.Telas.TelaBusca
             lblQuantidade.AutoSize = true;
             lblQuantidade.Font = new Font("Segoe UI", 11F);
             lblQuantidade.ForeColor = Color.FromArgb(88, 98, 112);
-            lblQuantidade.Location = new Point(253, 30);
+            lblQuantidade.Location = new Point(262, 30);
             lblQuantidade.Name = "lblQuantidade";
             lblQuantidade.Size = new Size(77, 20);
             lblQuantidade.TabIndex = 1;
@@ -282,6 +282,18 @@ namespace BaurusTour.Telas.TelaBusca
             pnlCabecalho.Name = "pnlCabecalho";
             pnlCabecalho.Size = new Size(1059, 312);
             pnlCabecalho.TabIndex = 0;
+            // 
+            // txtBusca
+            // 
+            txtBusca.BorderStyle = BorderStyle.None;
+            txtBusca.Font = new Font("Segoe UI", 13F);
+            txtBusca.ForeColor = Color.FromArgb(40, 48, 60);
+            txtBusca.Location = new Point(48, 174);
+            txtBusca.Name = "txtBusca";
+            txtBusca.PlaceholderText = "Buscar pontos turísticos...";
+            txtBusca.Size = new Size(587, 24);
+            txtBusca.TabIndex = 0;
+            txtBusca.TextChanged += txtBusca_TextChanged;
             // 
             // flpCategorias
             // 
@@ -386,18 +398,6 @@ namespace BaurusTour.Telas.TelaBusca
             btnCategoriaCompras.Text = "Compras";
             btnCategoriaCompras.UseVisualStyleBackColor = false;
             btnCategoriaCompras.Click += Categoria_Click;
-            // 
-            // txtBusca
-            // 
-            txtBusca.BorderStyle = BorderStyle.None;
-            txtBusca.Font = new Font("Segoe UI", 13F);
-            txtBusca.ForeColor = Color.FromArgb(40, 48, 60);
-            txtBusca.Location = new Point(48, 174);
-            txtBusca.Name = "txtBusca";
-            txtBusca.PlaceholderText = "Buscar pontos turísticos...";
-            txtBusca.Size = new Size(587, 24);
-            txtBusca.TabIndex = 0;
-            txtBusca.TextChanged += txtBusca_TextChanged;
             // 
             // lblSubtitulo
             // 

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour\\BaurusTour.csproj": {}
+    "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour V30\\BaurusTour.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour\\BaurusTour.csproj": {
+    "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour V30\\BaurusTour.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour\\BaurusTour.csproj",
+        "projectUniqueName": "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour V30\\BaurusTour.csproj",
         "projectName": "BaurusTour",
-        "projectPath": "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour\\BaurusTour.csproj",
+        "projectPath": "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour V30\\BaurusTour.csproj",
         "packagesPath": "C:\\Users\\Gustavo Fontanez\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour\\obj\\",
+        "outputPath": "C:\\Users\\Gustavo Fontanez\\Desktop\\Bauru's Tour V30\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Gustavo Fontanez\\AppData\\Roaming\\NuGet\\NuGet.Config",

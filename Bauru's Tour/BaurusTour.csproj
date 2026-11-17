@@ -39,7 +39,6 @@
   <ItemGroup>
     <None Update="Dados\**\*" CopyToOutputDirectory="PreserveNewest" />
     <None Update="Imagens\Pontos\**\*" CopyToOutputDirectory="PreserveNewest" />
-    <None Update="Manual\**\*" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

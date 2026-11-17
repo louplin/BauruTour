@@ -735,5 +735,10 @@ namespace BaurusTour.Telas.TelaDetalhe
                     Close();
             }
         }
+
+        private void webMapa_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
