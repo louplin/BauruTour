@@ -1,0 +1,3 @@
+﻿Coloque nesta pasta os prints das conversas pelo WhatsApp com colegas e moradores de Bauru
+(levantamento de necessidades). Cubra nomes, fotos e números de telefone antes de salvar.
+Sugestão de nomes: conversa_01.png, conversa_02.png ...

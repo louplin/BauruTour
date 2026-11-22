@@ -1,0 +1,8 @@
+Dependencias do Bauru's Tour
+
+MicrosoftEdgeWebview2Setup.exe - instalador oficial do Microsoft Edge WebView2 Runtime
+(Evergreen Bootstrapper), usado pelo mini mapa. O GERAR-INSTALADOR.bat baixa esse arquivo
+sozinho. Se nao conseguir, baixe em https://developer.microsoft.com/microsoft-edge/webview2/
+e salve nesta pasta com o nome MicrosoftEdgeWebview2Setup.exe.
+
+O .NET 10 nao precisa ser instalado separado: ele vai junto com o programa.
